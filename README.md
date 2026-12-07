@@ -1,29 +1,33 @@
-# Miro195
+# Miroslav Stejskal (`Miro195`)
 
-I build local-first data tools and zero-server web utilities that run in a browser.
-I use practical multi-model AI workflows to turn a design into working code and check the result.
+I build local-first data tools, zero-server browser utilities, and practical multi-model AI workflows.
+
+**[Try Live Browser Demos ↗](https://mirkovy-napady.web.app/builders)** · **[X / @STMrue ↗](https://x.com/STMrue)**
+
+| Context Radar (Live Demo) | Watchlist Labeler (Live Demo) |
+| --- | --- |
+| [![Context Radar](assets/context-radar.png)](https://mirkovy-napady.web.app/builders) | [![Watchlist Labeler](assets/watchlist-labeler.png)](https://mirkovy-napady.web.app/builders) |
 
 ## Featured Projects
 
-### [Context Radar](https://github.com/Miro195/context-radar)
+### [Context Radar](https://github.com/Miro195/context-radar) · `Node.js` `HTML/CSS/JS`
+Context-aware AI news curation built around a 70% active work / 30% wildcard mix. Collects public Atom/RSS feeds, deduplicates URLs, validates edition schemas, and renders an offline-ready card reader with local feedback.
+- *Next milestone:* plug in Grok structured outputs + X Search between collection and validation.
 
-A Node.js collector turns public release feeds into deduplicated candidates.
-A static reader shows how each item in a curated edition relates to a builder's current work.
+### [Watchlist Labeler](https://github.com/Miro195/watchlist-labeler) · `JavaScript` `Local-First`
+Browser utility for merging TradingView watchlists, detecting duplicates on import, tagging and scoring symbols, filtering with query logic, and exporting clean lists or full JSON backups — verified by 7 automated offline smoke tests.
 
-- Inspect the source and next step on each card.
-- Save cards and rate their relevance in the browser.
+### [Price Alert Engine](https://github.com/Miro195/price-alert-engine) · `Python` `SQLite` `Web UI`
+Local-first price threshold and drawdown evaluator backed by SQLite with an embedded web interface, deterministic offline CSV replay, and automated CI tests.
 
-### [Watchlist Labeler](https://github.com/Miro195/watchlist-labeler)
+## Currently Building (Private / Real-World)
 
-A browser utility for merging TradingView watchlists and labeling individual symbols.
-It counts duplicates on import and exports the filtered or checked symbols as TradingView text.
+Most of my day-to-day builds solve operational problems in private repositories before sanitized public templates are extracted:
 
-- Combine labels to narrow the table.
-- Back up the list with its labels and restore it locally.
+- **School Facilities & Maintenance App (Microsoft 365 / Power Apps):** Practical field tool for a high school caretaker and school leadership — mobile issue reporting with photos, triage filters, and due-date tracking built over Microsoft Lists with zero custom server maintenance *(sanitized UI template planned for public release)*.
+- **Grok-Powered Context Radar:** Connecting the existing Context Radar collector and JSON validator to Grok + X Search to rank signal against a rolling 7/30-day work footprint.
+- **Multi-Model Local-First Workflow:** Coordinating specialized AI models with strict role separation — architecture & review separated from delegated implementation and automated verification.
 
-[Live demos](https://mirkovy-napady.web.app/builders)
+## Stack
 
-## How I build
-
-I design the architecture and define the data contracts before delegating coding tasks.
-I review the implementation and use automated checks to verify the behavior.
+`Python` · `JavaScript / Node.js` · `SQLite` · `HTML/CSS` · `Firebase Hosting` · `Microsoft 365 / Power Apps`
